@@ -8,4 +8,4 @@ The machine could be developed better and put into use at many places where smal
 ### Principle and working
 We are using the diameter of different coins as the base of the project. 
 
-Since every type of coin has different diameters we can use it to our advantage to sort itself out by letting it slide on a plane with different sized holes with respect to the sizes of the coins. Simple vibrations from a dc motor can start pushing the coins into the slide.
+Since every type of coin in India has different diameters we can use it to our advantage to sort itself out by letting it slide on a plane with different sized holes with respect to the sizes of the coins. Simple vibrations from a dc motor can start pushing the coins into the slide.
