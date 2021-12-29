@@ -3,8 +3,7 @@
 In day to day life it is essesntial to handle the money very carefully (here our primary focus is the commercial areas),you see from a simple hotel to a 5star/7star restaurants,banks...and so on there are various kinds of methods adopted to manage the incoming hard cash notes (like note counting machine)but what about the "coins"?...the possible answer may be that we can handle the coins upto an extent but what if the coins are too bulky? we cannot simply pick each and every coin and sort it as Re1,Re2,Re5!
 Yes!Here the role of our sorting bot comes into the action, The Sorting bot which we are designing is to serve the same purpose. 
 
-As We Chose the 'Sorting Machine' our group will be making a prototype coin sorting machine to give you a glance of the degree of work it would do for you.
-The machine can be developed better and put into use at many places where small change travels far. Take local stores and banks for example, where sorting of coins would make queues travel faster and let more work get done improving the overall service to people.Hence Providing More Efficiency.
+Our Simple Bot Will be providing a little effficiency for managing the coins by reducing the effort of finding,picking each and every coin to directly picking up the specific coins to be returned back to the customers.  
 
 ## Principle and working
 ### On What Principle Does It Work ?
