@@ -7,7 +7,7 @@ Our Simple Bot Will be providing a little effficiency for managing the coins by 
 
 ## Principle and working
 ### On What Principle Does It Work ?
-Here We are using the diameters of the different coins as our main tool to identify them and sort accordingly in the project. 
+Here We are using the diameters of the different coins as our prime factor to identify them and sort accordingly in the project. 
 Since every type of coin has different diameter we use it to our advantage to sort itself out by letting it to slide through the different sized slits. 
 ### How Does It Work ?
 1. Coins are randomly put into a coin collection tray
