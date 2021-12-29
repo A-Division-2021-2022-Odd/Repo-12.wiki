@@ -1,5 +1,5 @@
 ## Pertinent information about the project
-# Project: Coin Sorting Machine
+# Project: Sorting Machine
 Nowadays sorting machines are becoming more in demand because of the situation of covid. Manpower will not be in demand as people wont have the privelage to travel to their respective jobs. Sorting machines will make work immensely easier and there by allowing people to invest manpower into other branches which could help develop the production or efficiency of work faster.
 
 Since the need statement given to us was 'Sorting Machine' our group will be making a prototype coin sorting machine to give us a glance of the degree of work it would do for us.
