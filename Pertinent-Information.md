@@ -1,4 +1,4 @@
-# Project: Sorting Machine
+# Project: Coin Sorting Machine
 ## Pertinent Info
 ### Why do we need this bot?
 In day to day life it is essesntial to handle the money very carefully (here our primary focus is the commercial areas),you see from a simple hotel to a 5star/7star restaurants,banks...and so on there are various kinds of methods adopted to manage the incoming hard cash notes (like note counting machine)but what about the "coins"?...the possible answer may be that we can handle the coins upto an extent but what if the coins are too bulky? we cannot simply pick each and every coin and sort it as Re1,Re2,Re5!
