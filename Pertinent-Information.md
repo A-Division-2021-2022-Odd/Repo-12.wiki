@@ -9,3 +9,12 @@ The machine could be developed better and put into use at many places where smal
 We are using the diameter of different coins as the base of the project. 
 
 Since every type of coin in India has different diameters we can use it to our advantage to sort itself out by letting it slide on a plane with different sized holes with respect to the sizes of the coins. Simple vibrations from a dc motor can start pushing the coins into the slide.
+### Principle:
+The Machine works on the principle that 
+1.Diameter of the various coins 
+### Working 
+1.Coins are randomly put into the tray
+2.Then The Coins are pushed into the main channel
+3.Thereafter the coin fall into their respective slots accordingly as per their diameter measurements
+4.Then the number of coins which fall into their slots are then counted 
+5.Now the machine displays the total amount of coins in their respective slots as well as the total money in all three slots
