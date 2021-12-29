@@ -5,12 +5,11 @@ Nowadays sorting machines are becoming more in demand because of the situation o
 Since the need statement given to us was 'Sorting Machine' our group will be making a prototype coin sorting machine to give us a glance of the degree of work it would do for us.
 The machine could be developed better and put into use at many places where small change travels far. Take local stores and banks for example, where sorting of change would make ques travel faster and let more work get done improving the overall service to people.
 
-### Principle and working
+## Principle and working
+### Principle
 We are using the diameter of different coins as the base of the project. 
 
 Since every type of coin in India has different diameters we can use it to our advantage to sort itself out by letting it slide on a plane with different sized holes with respect to the sizes of the coins. Simple vibrations from a dc motor can start pushing the coins into the slide.
-### Principle:
-Diameter of the coins 
 ### Working 
 1. Coins are randomly put into the tray
 1. Then The Coins are pushed into the main channel
