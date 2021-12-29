@@ -16,3 +16,7 @@ Since every type of coin has different diameter we use it to our advantage to so
 1. Then the number of coins which fall into their respective slots are then counted  
 1. Later the machine displays the total number of coins in their respective slots as well as the total sum of amount in each slot
 1. Finally If the User wishes to know the net amount in all the three slots then grand total of slots re1,re2,re5 will be retotalled and displayed. 
+
+### Sources
+ google.com &
+ youtube.com
