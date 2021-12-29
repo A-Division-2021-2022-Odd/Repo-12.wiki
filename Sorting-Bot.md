@@ -19,5 +19,5 @@ Since every type of coin has different diameter we use it to our advantage to so
 1. Finally If the User wishes to know the net amount in all the three slots then grand total of slots re1,re2,re5 will be retotalled and displayed. 
 
 ### Sources
- Youtube: https://youtu.be/N5rcbEsfzlo
- Google : https://hackster.imgix.net/uploads/attachments/1104130/thumb_img_4514_1024_6U5NCuUEfx.jpg?auto=compress%2Cformat&w=740&h=555&fit=max
+*  Youtube: https://youtu.be/N5rcbEsfzlo
+*  Google : https://hackster.imgix.net/uploads/attachments/1104130/thumb_img_4514_1024_6U5NCuUEfx.jpg?auto=compress%2Cformat&w=740&h=555&fit=max
