@@ -1,5 +1,5 @@
 # The Coin Sorting Bot
-![Picture mentioned here is for visualtion purpose only](https://m.media-amazon.com/images/I/81o-pVCTxWL._AC_SL1500_.jpg)
+
 ## Why do we need this bot?
 In day to day life it is essesntial to handle the money very carefully (here our primary focus is the commercial areas),you see from a simple hotel to a 5star/7star restaurants,banks...and so on there are various kinds of methods adopted to manage the incoming hard cash notes (like note counting machine)but what about the "coins"?...the possible answer may be that we can handle the coins upto an extent but what if the coins are too bulky? we cannot simply pick each and every coin and sort it as Re1,Re2,Re5!
 Yes!Here the role of our sorting bot comes into the action, The Sorting bot which we are designing is to serve the same purpose. 
