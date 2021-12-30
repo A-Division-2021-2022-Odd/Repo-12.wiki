@@ -7,7 +7,7 @@ Yes! Here the role of our sorting bot comes into the action, The Sorting bot whi
 Our Simple Bot will provide a little efficiency for managing the coins by reducing the effort of finding, picking each and every coin to directly picking up the specific coins to be returned back to the customers.  
 
 ## Principle and working
-### What principle does it work on ?
+### What principle does it work with?
 Here We are using the diameters of the different coins as our prime factor to identify them and sort accordingly in the project. 
 Since every type of coin has different diameter we use it to our advantage to sort them out by letting it them to slide through different sized slits. 
 ### How Does It Work ?
