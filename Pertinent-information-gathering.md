@@ -1,5 +1,7 @@
 # Sorting Bots
-So Generally Sorting is the process of arranging data into meaningful order so that you can analyze it more effectively. ... sort text data into alphabetical order. sort numeric data into numerical order. group sort data to many levels, for example, you can sort on City within Month within Year.
+## What is Sorting ?
+Before We Actually Describe About So Called "Bot"We A Basic Question Comes to Mind That What Is Sorting ?
+Generally Sorting is the process of arranging data into meaningful order so that you can analyze it more effectively. ... sort text data into alphabetical order. sort numeric data into numerical order. group sort data to many levels, for example, you can sort on City within Month within Year.
 ## Types of coin sorting bots
 ## 1. The DIY coin sorting Bot 
  This cardboard based coin sorting machine will calculate and display total value of coins. It will also sort the coins by value. It seems to be an 
