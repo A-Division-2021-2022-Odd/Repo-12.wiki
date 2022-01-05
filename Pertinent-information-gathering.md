@@ -127,14 +127,14 @@ labors.
 ![object sorter 2](https://www.researchgate.net/profile/Jamshed-Iqbal-2/publication/280642894/figure/fig3/AS:667719041044493@1536208033556/AUTAREP-performing-object-sorting-operation-12.png)
 
 ### Refrences and Sources
-].”Colour object counting and sorting mechanism using
+1.”Colour object counting and sorting mechanism using
 image processing approach” Avadhoot R.Telepatil1, 2Prashant
 M. Jadhav Assistant Professor, Electronics & Telecomm.
 Engg. Dept, D.K.T.E’s TEI, Ich2 Assistant Professor,
 Electronics Engg. Dept, D.K.T.E’s TEI, Ich
 
-Google images: https://www.researchgate.net/profile/Jamshed-Iqbal-2/publication/280642894/figure/fig3/AS:667719041044493@1536208033556/AUTAREP-performing-object-sorting-operation-12.png
-
+2.“multiple object recognition robot” Vinod D. Mhaske1
+,Vishwas Shivsamb2, Prof. S.S. Dathkhore3
 
 # Marble sorting machine 
 ![](https://images.littlebits.net/uploads/user/45161/Marble_feeder.JPG?h=500)
