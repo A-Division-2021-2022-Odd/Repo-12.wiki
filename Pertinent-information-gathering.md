@@ -61,17 +61,16 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 The machine uses PIC16F628A micro-controller and it is programmed using MikroElektronika.
 |Sl.no|Contents|
 |-----|--------|
-|1.|Arduino Nano R3|
-|2. |3 TCRT5000 IR Sensors| 
-|3.| 12C LCD Module| 
-|4.| 9V Battery| 
-|5.| One Switch|
-|6.| Adafruit Standard LCD – 16 x 2 White on Blue|
-|7.| 3 x 10 Ohm Resistor| 
+|1.| External AC Power Supply|
+|2.| DC Motor| 
+|3.| Roller| 
+|4.| Aligners| 
+|5.| Plates Magazine|
+|6.| Micro Switch|
+|7.| PhotoCell| 
 |8.| One Full Size Cardboard| 
 |9.| Jumper Wires| 
-|10.| Resistor 10k Ohm| 
-|11.| 10 Ohm Resistor|
+|10.| Some Wooden Frames/Cuttings Of Different Cross Sections|
 ### Sources 
 Images And Copyright Holders: https://howtomechatronics.com
 
