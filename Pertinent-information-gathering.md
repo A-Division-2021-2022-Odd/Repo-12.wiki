@@ -140,13 +140,19 @@ labors.
 image processing approach” Avadhoot R.Telepatil1, 2Prashant
 M. Jadhav Assistant Professor, Electronics & Telecomm.
 Engg. Dept, D.K.T.E’s TEI, Ich2 Assistant Professor,
-Electronics Engg. Dept, D.K.T.E’s TEI, Ich
+Electronics Engg. Dept, D.K.T.E’s TEI, Ich 
 
 2.“multiple object recognition robot” Vinod D. Mhaske1
 ,Vishwas Shivsamb2, Prof. S.S. Dathkhore3
 
+3.https://www.ijert.org/object-sorting-robot-using-image-processing
+
+# The Color Sorting Bot
+
+## Design
+All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modeling software I made the design of the color sorter and here’s its working principle:
 # Marble sorting machine 
-![](https://images.littlebits.net/uploads/user/45161/Marble_feeder.JPG?h=500)
+
 
 ### What is the use of this machine?
 It is used to sort different size of marbles
