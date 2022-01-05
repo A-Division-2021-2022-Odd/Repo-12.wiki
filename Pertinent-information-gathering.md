@@ -29,6 +29,9 @@ Here, they make use of IR LEDs as motion detectors. He wired the first IR LED fo
 ### Image Explaining Cardboard Coin Sorting and Banking Machine Schematic
 ![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed.png)
 # Automatic sorting machine – Mechatronics Student Project
+## About
+This machine was created as a student project for the subject Construction & CAD, at the Mechanical Engineering faculty in Skopje, by a team of five students.
+It is a machine that is sorting two types of plates. One of the plates have holes and the other ones don’t have. Our task was to develop a machine that will sort out these plates automatically. We have came out with this solution, which actually won the first place out of 25 other machines.
 
 
 ## The Simple coin sorting bot
