@@ -204,5 +204,68 @@ All we need for this Arduino project is one color sensor (TCS3200) and two hobby
 
 ### Reference and credits to: 
 https://howtomechatronics.com/projects/arduino-color-sorter-project/
+# Screw sorting machine
+![](https://content.instructables.com/ORIG/FRZ/2DR6/JRGOIVIN/FRZ2DR6JRGOIVIN.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=c343fcd70a36c180bbcccae69017f3cd)
+## What does the machine do?
+* This machine picks the screw and place them in different boxes. It consists of robotic arm which handles an electromagnet, A translucent worktable above lights and a camera on the top. After spreading some screws and nuts on the worktable , the lights are turned on and a picture is taken. An algorithm detects the part shapes and returns their positions. finally the arm with the electromagnet places one by one in the desired boxes. 
+##  Step wise procedure:
+### Step 1 : Tools and materials
+### Tools :
+ * Laser cutter 
+*  Angle grinder
+*  Hacksaw 
+*  Screwdriver
+*  Clamps
+*  Hot glue gun 
+### Materials :
+* Plywood
+* White translucent plastic
+* Computer
+* Webcam
+* Arduino with 4 PWM output/Analog
+* Prototyping board 
+* Electronic wire 
+* Switching transistor
+* Diode 
+* Resistors
+* Power supply 
+* Servo micro
+* Servos standard 
+* Wood glue 
+* Metallic corner with screws
+* Wooden rod
+* Hot glue
+* Enamelled copper wire 
+* Soft iron 
+* Light bulbs with sockets 
+* Connector strip
+* Electric wire with sockets 
+* Bearings 
+* Timing belt 
+* Screws 
+* Relay board module 
+ ### Step 2 : Making of the light box
+![](https://content.instructables.com/ORIG/FO6/7A27/JRGOIU0M/FO67A27JRGOIU0M.jpg?auto=webp&frame=1&width=893&height=1024&fit=bounds&md=161d6e78ce7f312adf50bd5eeb80de9e)
+![](https://content.instructables.com/ORIG/FHM/JNUB/JRGOITZU/FHMJNUBJRGOITZU.jpg?auto=webp&frame=1&width=307&height=1024&fit=bounds&md=5325263d35ad382a1b61ed5a78558c06)
+![](https://content.instructables.com/ORIG/F2W/I75F/JRGONCE4/F2WI75FJRGONCE4.jpg?auto=webp&frame=1&width=307&height=1024&fit=bounds&md=9a8d6ec56889cc91ec263e3483e6a958)
+![](https://content.instructables.com/ORIG/FXB/MR45/JRGOIU4V/FXBMR45JRGOIU4V.jpg?auto=webp&frame=1&width=307&height=1024&fit=bounds&md=9c474e673ec8b81da99ad24dfa548d84)
+###  Step 3 : Making of the robot arm
+![](https://content.instructables.com/ORIG/FAD/9YTR/JRGOK3I5/FAD9YTRJRGOK3I5.jpg?auto=webp&frame=1&width=800&height=1024&fit=bounds&md=f355776095aaf26b7aa5644fe26af0e7)
+![](https://content.instructables.com/ORIG/F8L/BHSW/JRGOIU67/F8LBHSWJRGOIU67.jpg?auto=webp&frame=1&width=400&height=1024&fit=bounds&md=0b4dcd3b6e1a4ed7add46caa10636640)
+![](https://content.instructables.com/ORIG/FEM/SW2O/JRGOIU39/FEMSW2OJRGOIU39.jpg?auto=webp&frame=1&width=400&height=1024&fit=bounds&md=9f795f20441a20851f0e55a4279b871d)
+###  Step 4 : Making of the electromagnet
+![](https://content.instructables.com/ORIG/FUX/9OHC/JRGOITVW/FUX9OHCJRGOITVW.jpg?auto=webp&frame=1&width=711&height=1024&fit=bounds&md=ac49028383c8fdd10d50a08fe5df4805)
+![](https://content.instructables.com/ORIG/FJP/V245/JRKYW8E2/FJPV245JRKYW8E2.jpg?auto=webp&frame=1&crop=2:3&width=321&height=1024&fit=bounds&md=1ee656fc747e7081ee252e52941109e9)
+###  Step 5 : Making of the circuit
+![](https://content.instructables.com/ORIG/FMO/79G8/JROTOCCW/FMO79G8JROTOCCW.jpg?auto=webp&frame=1&width=800&height=1024&fit=bounds&md=f6ab470a288336f0a35807150be8d9c4)
+###  Step 6 : The code 
+###  Step 7 : The final touches
+![](https://content.instructables.com/ORIG/F2L/V9N8/JRGOIU84/F2LV9N8JRGOIU84.jpg?auto=webp&frame=1&width=525&height=1024&fit=bounds&md=b51eb8a7b6e9ad70607eea65071c1aec) 
+
+
+
+     
+
+
 
 
