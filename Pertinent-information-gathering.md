@@ -166,10 +166,4 @@ Electronics Engg. Dept, D.K.T.E’s TEI, Ich
 
 ## Design
 All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modeling software I made the design of the color sorter and here’s its working principle:
-# Marble sorting machine 
 
-
-### What is the use of this machine?
-It is used to sort different size of marbles
-### Priniciple and working
-The principle behind this is that the diameter of the vary from 
