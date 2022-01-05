@@ -1,4 +1,4 @@
-# Sorting Bots
+# **Sorting Bots**
 ## _What is Sorting_ ?
 Before We Actually Describe About So Called "Bot"We A Basic Question Comes to Mind That What Is Sorting ?
 So,Generally Sorting is the process of arranging data into meaningful order so that you can analyze it more effectively. ... sort text data into alphabetical order. sort numeric data into numerical order. group sort data to many levels, for example, you can sort on City within Month within Year.
