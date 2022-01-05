@@ -46,6 +46,8 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/Automatic-Sorting-Machine1.jpg?ezimgfmt=rs:400x600/rscb2/ng:webp/ngcb2)
 #### Fig.2
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/Roller-and-Aligners.jpg?ezimgfmt=rs:780x438/rscb2/ng:webp/ngcb2)
+#### Fig.3
+![](https://howtomechatronics.com/wp-content/uploads/2015/01/Micro-Switch.jpg?ezimgfmt=rs:780x452/rscb2/ng:webp/ngcb2)
 
 
 
