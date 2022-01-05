@@ -13,8 +13,8 @@ It is a modern concept which gives a digital life to the sophisticated sorting p
 ![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed-1_0.jpg)
 
 ### Components Used To Build it
-|s.no|Contents|
-|----|------|
+|Sl.no|Contents|
+|-----|--------|
 |1.|Arduino Nano R3|
 |2. |3 TCRT5000 IR Sensors| 
 |3.| 12C LCD Module| 
@@ -59,9 +59,8 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/Electronics-circuit.jpg?ezimgfmt=rs:780x544/rscb2/ng:webp/ngcb2)
 
 The machine uses PIC16F628A micro-controller and it is programmed using MikroElektronika.
-|
-s.no|Contents|
-|----|------|
+|Sl.no|Contents|
+|-----|--------|
 |1.|Arduino Nano R3|
 |2. |3 TCRT5000 IR Sensors| 
 |3.| 12C LCD Module| 
