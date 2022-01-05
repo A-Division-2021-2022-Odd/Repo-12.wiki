@@ -77,7 +77,7 @@ The machine uses PIC16F628A micro-controller and it is programmed using MikroEle
 Images And Copyright Holders: https://howtomechatronics.com
 
 
-## Coin Sorting Bot 
+## 3.Simple Coin Sorting Bot 
 ![Pictures mentioned here is for visualtion purpose only](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg)
 ## Why do we need this bot?
 In day to day life it is essential to handle the money very carefully (here our primary focus is the commercial areas),you see from a simple hotel to a 5star/7star restaurants,banks...and so on there are various kinds of methods adopted to manage the incoming hard cash notes (like note counting machine)but what about the "coins"?...the possible answer may be that we can handle the coins up to an extent but what if the coins are too bulky? we cannot simply pick each and every coin and sort it as Rs1,Rs2,Rs5!
@@ -118,7 +118,7 @@ Since every type of coin has different diameter we use it to our advantage to so
 
 ![object sorter](https://www.intimus.com/wp-content/uploads/2018/01/Intimus-CB-15-Industrial-Coin-Sorter-Wrapper.jpg)
 
-# The Object Sorting Bot
+# 4.The Object Sorting Bot
 In many Industrial application systems object sorting based on different criteria. The colour can be one of the criteria. The real
 challenge is to improve existing sorting system in the modular processing system which consists of four integrated stations of
 identification, processing, selection and sorting with a new image processing feature. Object Sorting Robot using image
@@ -177,7 +177,7 @@ Electronics Engg. Dept, D.K.T.E’s TEI, Ich
 
 3.https://www.ijert.org/object-sorting-robot-using-image-processing
 
-# The Color Sorting Bot
+# 5.The Color Sorting Bot
 
 ## Design
 All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modeling software I made the design of the color sorter and here’s its working principle:
