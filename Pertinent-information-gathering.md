@@ -203,9 +203,8 @@ All we need for this Arduino project is one color sensor (TCS3200) and two hobby
 * Power Jack
 
 ### Reference and credits to: 
-https://howtomechatronics.com/projects/arduino-color-sorter-project/
-# NEED STATEMENT : SORTING MACHINE 
- ## Screw sorting machine
+https://howtomechatronics.com/projects/arduino-color-sorter-project
+ ## 6. Screw sorting machine
 ![](https://content.instructables.com/ORIG/FRZ/2DR6/JRGOIVIN/FRZ2DR6JRGOIVIN.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=c343fcd70a36c180bbcccae69017f3cd)
 ## What does the machine do?
 * This machine picks the screw and place them in different boxes. It consists of robotic arm which handles an electromagnet, A translucent worktable above lights and a camera on the top. After spreading some screws and nuts on the worktable , the lights are turned on and a picture is taken. An algorithm detects the part shapes and returns their positions. finally the arm with the electromagnet places one by one in the desired boxes. 
