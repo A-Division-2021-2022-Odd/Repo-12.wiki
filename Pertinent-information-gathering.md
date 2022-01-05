@@ -1,32 +1,34 @@
 # Sorting Bots
-### DIY Coin Sorting and Counter
+## Types of coin sorting bots
+## The DIY coin sorting Bot 
  This cardboard based coin sorting machine will calculate and display total value of coins. It will also sort the coins by value. It seems to be an 
  inexpensive fit for every bank and cashier of the company and can be built on their own. Ikhsan Ismail, a DIY maker has come up with yet another 
  interesting DIY project.
 ![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed-1_0.jpg)
 
 ### Components Used To Build it
-|Contents|
-|---------|
-|1. Arduino Nano R3|
-|2. 3 TCRT5000 IR Sensors| 
-|3. 12C LCD Module| 
-|4. 9V Battery| 
-|5. One Switch|
-|6. Adafruit Standard LCD – 16 x 2 White on Blue|
-|7. 3 x 10 Ohm Resistor| 
-|8. One Full Size Cardboard| 
-|9. Jumper Wires| 
-|10. Resistor 10k Ohm| 
-|11. 10 Ohm Resistor|
+|s.no|Contents|
+|----|------|
+|1.|Arduino Nano R3|
+|2. |3 TCRT5000 IR Sensors| 
+|3.| 12C LCD Module| 
+|4.| 9V Battery| 
+|5.| One Switch|
+|6.| Adafruit Standard LCD – 16 x 2 White on Blue|
+|7.| 3 x 10 Ohm Resistor| 
+|8.| One Full Size Cardboard| 
+|9.| Jumper Wires| 
+|10.| Resistor 10k Ohm| 
+|11.| 10 Ohm Resistor|
 
-## So how does this works
+## So how does this work
  Well, you would be inserting the coins via slider and the hole. As the IR sensor detects the coin, it sends an IT signal to the infrared sensor. It receives the signals and passes it on to the Arduino. Here, IR light plays the main role. The wavelength of this light is longer than the visible light, so when the IR sensors detect any infrared ray they transform it into electric current. The current gets detected by a amperage or voltage detector. The main feature of LEDs is that these entities generate a specific light wavelength whenever electric current is applied. However, LEDs also generate current as these get subjected to similar wavelength of light. Practical application of this concept can be seen here in this project. 
 
 Here, they make use of IR LEDs as motion detectors. He wired the first IR LED for light emission while the second one was used for transmitting signals as these receive IR input. As some object comes in the range of IR emitter, an IR signal is reflected back. The signal can also be used for other functions like opening up sliding doors, turning on light, or best setting off an alarm. You may see the schematic down here: 
 ### Image Explaining Cardboard Coin Sorting and Banking Machine Schematic
 ![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed.png)
-# The Coin Sorting Bot
+
+## The Simple coin sorting bot
 ![Pictures mentioned here is for visualtion purpose only](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg)
 ## Why do we need this bot?
 In day to day life it is essential to handle the money very carefully (here our primary focus is the commercial areas),you see from a simple hotel to a 5star/7star restaurants,banks...and so on there are various kinds of methods adopted to manage the incoming hard cash notes (like note counting machine)but what about the "coins"?...the possible answer may be that we can handle the coins up to an extent but what if the coins are too bulky? we cannot simply pick each and every coin and sort it as Rs1,Rs2,Rs5!
