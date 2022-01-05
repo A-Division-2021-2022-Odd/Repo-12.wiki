@@ -194,6 +194,15 @@ All we need for this Arduino project is one color sensor (TCS3200) and two hobby
 
 ![color](https://howtomechatronics.com/wp-content/uploads/2016/07/Arduino-Color-Sorting-Machine-Circuit-Schematic.png)
 
+### Materials required
+* TCS230 TCS3200 Color Sensor
+* Arduino Nano
+* Breadboard and Jump Wires
+* Servo Motor 
+* Switch
+* Power Jack
+
 ### Reference and credits to: 
 https://howtomechatronics.com/projects/arduino-color-sorter-project/
+
 
