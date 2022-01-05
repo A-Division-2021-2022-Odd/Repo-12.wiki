@@ -2,7 +2,8 @@
 ### DIY Coin Sorting and Counter
  This cardboard based coin sorting machine will calculate and display total value of coins. It will also sort the coins by value. It seems to be an 
  inexpensive fit for every bank and cashier of the company and can be built on their own. Ikhsan Ismail, a DIY maker has come up with yet another 
- interesting DIY project. 
+ interesting DIY project.
+![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed-1_0.jpg)
 # The Coin Sorting Bot
 ![Pictures mentioned here is for visualtion purpose only](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg)
 ## Why do we need this bot?
