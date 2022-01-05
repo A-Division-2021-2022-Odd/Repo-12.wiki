@@ -54,3 +54,49 @@ Since every type of coin has different diameter we use it to our advantage to so
 ### Sources
 *  Youtube: https://youtu.be/N5rcbEsfzlo
 *  Google : https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg
+
+# The Object Sorting Bot
+In many Industrial application systems object sorting based on different criteria. The colour can be one of the criteria. The real
+challenge is to improve existing sorting system in the modular processing system which consists of four integrated stations of
+identification, processing, selection and sorting with a new image processing feature. Object Sorting Robot using image
+processing is operating with ARM 7 and MATLAB software. For the detection of colour, it uses image processing technique. This
+robot has robotic arm which is used for the function of pick and place, and its arm can move in a vertical direction. This paper
+presents a object sorting system which is based upon the colour with the advantage of image processing. Image is captured in realtime by a webcam and then image processing is used for identification of colour and information out of it. This information is
+used for picking process of the perticular object on the basis of colour and place at desired position. The Proposed system deals
+with an automated material handling system. The aim of the project is classify the objects based on its colour, with advantage of
+low cost and highly accurate results.
+
+## How the bot works
+Robot is a mechanical device that is designed and
+programmed to carry out instruction and perform particular
+duties automatically, with speed and precision. Robots are
+reprogrammable devices and best suited in sensing, gripping,
+and moving objects or in performing repetitive tasks such as
+pick and place, welding, handling radioactive elements and
+exploration tasks. The goal of the object sorting robot using
+image processing is to develop a typical model used to pick
+and place the desired colour objects from one location to
+another. This robot is used in sorting the objects in a mixture
+of different colour objects. MATLAB software is used to
+achieve the goal of this project. MATLAB software is consist
+a lot of image processing library which is use for object
+detection based on colour. Coding of this project is done in
+MATLAB software and it shall be efficient to achieve our
+goal. An algorithm was developed in MATLAB system is to
+recognize the colour and send command to the microcontroller
+with the help of serial communication. This project involves
+with a main tasks, which are coloured object search detection,
+and navigation. Some industrial work can be dangerous to
+human, so this robot is can be used for reduce the risk for
+human also it can help to consume less time and used to avoid
+labors.
+
+### Components needed
+1. ARM 7(LPC 2138)
+2. Camera
+3. MATLAB
+4. Servo motor
+5. Stepper motor
+
+![object sorter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTONpvBG6z-hEGMxmD4Ina2ZBiRdVSofdARoqKbnOw9Fo9CNx1q0c0si3AB534vtK1mquc&usqp=CAU)
+
