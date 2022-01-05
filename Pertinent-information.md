@@ -8,7 +8,7 @@
 ### Components Used To Build it
 |sl.no|Name Of The Components|
 |-----|----------------------|
-|1.|Arduino Nano R3|
+|1.Arduino Nano R3|
 |2.|3 TCRT5000 IR Sensors| 
 |3.|12C LCD Module| 
 |4.|9V Battery| 
