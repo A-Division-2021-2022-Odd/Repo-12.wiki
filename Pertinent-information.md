@@ -6,7 +6,7 @@
 ![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed-1_0.jpg)
 
 ### Components Used To Build it
-|sl.no|Name Of The Components|
+|Name Of The Components|
 |-----|----------------------|
 |1.Arduino Nano R3|
 |2.|3 TCRT5000 IR Sensors| 
