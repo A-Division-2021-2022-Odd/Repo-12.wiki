@@ -28,7 +28,8 @@
 Here, they make use of IR LEDs as motion detectors. He wired the first IR LED for light emission while the second one was used for transmitting signals as these receive IR input. As some object comes in the range of IR emitter, an IR signal is reflected back. The signal can also be used for other functions like opening up sliding doors, turning on light, or best setting off an alarm. You may see the schematic down here: 
 ### Image Explaining Cardboard Coin Sorting and Banking Machine Schematic
 ![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed.png)
-## Automatic sorting machine – Mechatronics Student Project
+# Automatic sorting machine – Mechatronics Student Project
+
 
 ## The Simple coin sorting bot
 ![Pictures mentioned here is for visualtion purpose only](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg)
