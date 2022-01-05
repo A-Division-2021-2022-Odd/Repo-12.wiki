@@ -6,7 +6,7 @@ So,Generally Sorting is the process of arranging data into meaningful order so t
 It is a modern concept which gives a digital life to the sophisticated sorting process and makes the complicated procedures easier upto an extent or almost easy-peasy.
 
 ## Some Of The Sorting Bots
-## 1.The DIY coin sorting Bot
+## _1.The DIY coin sorting Bot_
  This cardboard based coin sorting machine will calculate and display total value of coins. It will also sort the coins by value. It seems to be an 
  inexpensive fit for every bank and cashier of the company and can be built on their own. Ikhsan Ismail, a DIY maker has come up with yet another 
  interesting DIY project.
