@@ -204,7 +204,8 @@ All we need for this Arduino project is one color sensor (TCS3200) and two hobby
 
 ### Reference and credits to: 
 https://howtomechatronics.com/projects/arduino-color-sorter-project/
-# Screw sorting machine
+# NEED STATEMENT : SORTING MACHINE 
+ ## Screw sorting machine
 ![](https://content.instructables.com/ORIG/FRZ/2DR6/JRGOIVIN/FRZ2DR6JRGOIVIN.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=c343fcd70a36c180bbcccae69017f3cd)
 ## What does the machine do?
 * This machine picks the screw and place them in different boxes. It consists of robotic arm which handles an electromagnet, A translucent worktable above lights and a camera on the top. After spreading some screws and nuts on the worktable , the lights are turned on and a picture is taken. An algorithm detects the part shapes and returns their positions. finally the arm with the electromagnet places one by one in the desired boxes. 
@@ -258,9 +259,12 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 ![](https://content.instructables.com/ORIG/FJP/V245/JRKYW8E2/FJPV245JRKYW8E2.jpg?auto=webp&frame=1&crop=2:3&width=321&height=1024&fit=bounds&md=1ee656fc747e7081ee252e52941109e9)
 ###  Step 5 : Making of the circuit
 ![](https://content.instructables.com/ORIG/FMO/79G8/JROTOCCW/FMO79G8JROTOCCW.jpg?auto=webp&frame=1&width=800&height=1024&fit=bounds&md=f6ab470a288336f0a35807150be8d9c4)
-###  Step 6 : The code 
+###  Step 6 : The code
+ https://github.com/adrienrosselet/optical-screw-sorter
 ###  Step 7 : The final touches
 ![](https://content.instructables.com/ORIG/F2L/V9N8/JRGOIU84/F2LV9N8JRGOIU84.jpg?auto=webp&frame=1&width=525&height=1024&fit=bounds&md=b51eb8a7b6e9ad70607eea65071c1aec) 
+### Reference and credits to : 
+instructables.com 
 
 
 
