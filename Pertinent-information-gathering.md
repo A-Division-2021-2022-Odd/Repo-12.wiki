@@ -50,6 +50,7 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/Micro-Switch.jpg?ezimgfmt=rs:780x452/rscb2/ng:webp/ngcb2)
 #### Fig.4
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/LED-and-Photocell.jpg?ezimgfmt=rs:780x386/rscb2/ng:webp/ngcb2)
+## Schematic Circuit Diagram
 
 
 
