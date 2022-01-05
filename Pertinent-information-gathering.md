@@ -33,6 +33,15 @@ Here, they make use of IR LEDs as motion detectors. He wired the first IR LED fo
 This machine was created as a student project for the subject Construction & CAD, at the Mechanical Engineering faculty in Skopje, by a team of five students.
 It is a machine that is sorting two types of plates. One of the plates have holes and the other ones don’t have. Our task was to develop a machine that will sort out these plates automatically. We have came out with this solution, which actually won the first place out of 25 other machines.
 [Automatic Sorting Machine](https://youtu.be/qmADj6uyrW0)
+## How It Works
+* This is how the Automatic Sorting Machine works:
+* The plates are fed into the machine by hand.
+* The roller aligns the plates to fall in the plate magazine one by one.
+* When the plate reach the bottom of the sorter, it triggers a micro switch.
+* When the switch is on, the LED turns ON.
+* If the plate has a hole the Photocell will receive more light and the motor will rotate to one side.
+* If the plate doesn’t have a hole the Photocell will receive less light and the motor will rotate to the other side.
+
 
 
 ## The Simple coin sorting bot
