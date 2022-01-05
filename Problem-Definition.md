@@ -12,3 +12,5 @@
 
 ## Problem definition version 1.1:
 Design a semiautomatic durable machine which is portable and powered by battery and should be able to sort coins from different countries.
+
+### After reviewing the problem once again
