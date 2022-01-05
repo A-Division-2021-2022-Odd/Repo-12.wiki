@@ -102,6 +102,21 @@ Since every type of coin has different diameter we use it to our advantage to so
 ### Sources
 *  Youtube: https://youtu.be/N5rcbEsfzlo
 *  Google : https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg
+## Some needed materials 
+
+1.small display screen
+
+![screen](https://5.imimg.com/data5/HL/PL/MY-651239/8x2-small-lcd-500x500.jpg)
+
+2.Adruino
+
+![adruino](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
+
+3.  Wires
+
+4.  Frame for the body
+
+![object sorter](https://www.intimus.com/wp-content/uploads/2018/01/Intimus-CB-15-Industrial-Coin-Sorter-Wrapper.jpg)
 
 # The Object Sorting Bot
 In many Industrial application systems object sorting based on different criteria. The colour can be one of the criteria. The real
@@ -166,4 +181,19 @@ Electronics Engg. Dept, D.K.T.E’s TEI, Ich
 
 ## Design
 All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modeling software I made the design of the color sorter and here’s its working principle:
+![color](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorting-Machine-Arduino-Project-Solidworks-Model.jpg)
+
+## Working 
+* Initially, the colored skittles which are held in the charger drop into the platform attached on the top servo motor.
+* Then the servo motor rotates and brings the skittle to the color sensor which detects its color.
+* After that the bottom servo motor rotates to the particular position and then the top servo motor rotates again till the skittle drop into the guide rail.
+
+![object sorter](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorting-Machine-Servo-Motors.jpg)
+
+###  Circuit schematics for color sorter
+
+![color](https://howtomechatronics.com/wp-content/uploads/2016/07/Arduino-Color-Sorting-Machine-Circuit-Schematic.png)
+
+### Reference and credits to: 
+https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
