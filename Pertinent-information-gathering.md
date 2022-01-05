@@ -1,7 +1,7 @@
 # Sorting Bots
 # The Coin Sorting Bot
 ## Types of coin sorting bots
-## The DIY coin sorting Bot 
+## 1. The DIY coin sorting Bot 
  This cardboard based coin sorting machine will calculate and display total value of coins. It will also sort the coins by value. It seems to be an 
  inexpensive fit for every bank and cashier of the company and can be built on their own. Ikhsan Ismail, a DIY maker has come up with yet another 
  interesting DIY project.
@@ -28,7 +28,7 @@
 Here, they make use of IR LEDs as motion detectors. He wired the first IR LED for light emission while the second one was used for transmitting signals as these receive IR input. As some object comes in the range of IR emitter, an IR signal is reflected back. The signal can also be used for other functions like opening up sliding doors, turning on light, or best setting off an alarm. You may see the schematic down here: 
 ### Image Explaining Cardboard Coin Sorting and Banking Machine Schematic
 ![](https://b3van8qm1o7ou9d3b48qdhsg-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/unnamed.png)
-# Automatic sorting machine – Mechatronics Student Project
+# 2. Automatic sorting machine – Mechatronics Student Project
 ## About
 This machine was created as a student project for the subject Construction & CAD, at the Mechanical Engineering faculty in Skopje, by a team of five students.
 It is a machine that is sorting two types of plates. One of the plates have holes and the other ones don’t have. Our task was to develop a machine that will sort out these plates automatically. We have came out with this solution, which actually won the first place out of 25 other machines.
