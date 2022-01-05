@@ -62,7 +62,7 @@ The machine uses PIC16F628A micro-controller and it is programmed using MikroEle
 Images And Copyright Holders: https://howtomechatronics.com
 
 
-# The Coin Sorting Bot(Our Project)
+## Coin Sorting Bot 
 ![Pictures mentioned here is for visualtion purpose only](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg)
 ## Why do we need this bot?
 In day to day life it is essential to handle the money very carefully (here our primary focus is the commercial areas),you see from a simple hotel to a 5star/7star restaurants,banks...and so on there are various kinds of methods adopted to manage the incoming hard cash notes (like note counting machine)but what about the "coins"?...the possible answer may be that we can handle the coins up to an extent but what if the coins are too bulky? we cannot simply pick each and every coin and sort it as Rs1,Rs2,Rs5!
