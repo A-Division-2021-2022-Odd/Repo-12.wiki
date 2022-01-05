@@ -41,7 +41,7 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 * When the switch is on, the LED turns ON.
 * If the plate has a hole the Photocell will receive more light and the motor will rotate to one side.
 * If the plate doesn’t have a hole the Photocell will receive less light and the motor will rotate to the other side.
-### IMages Describing The Parts Of The Bot
+### Images Describing The Parts Of The Bot
 
 
 
