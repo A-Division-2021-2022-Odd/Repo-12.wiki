@@ -59,6 +59,8 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/Electronics-circuit.jpg?ezimgfmt=rs:780x544/rscb2/ng:webp/ngcb2)
 
 The machine uses PIC16F628A micro-controller and it is programmed using MikroElektronika.
+
+### Components Used To Build it
 |Sl.no|Contents|
 |-----|--------|
 |1.| External AC Power Supply|
