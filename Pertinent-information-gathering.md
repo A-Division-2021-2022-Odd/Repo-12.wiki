@@ -42,6 +42,7 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 * If the plate has a hole the Photocell will receive more light and the motor will rotate to one side.
 * If the plate doesn’t have a hole the Photocell will receive less light and the motor will rotate to the other side.
 ### Images Describing The Parts Of The Bot
+#### Figure 1.
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/Automatic-Sorting-Machine1.jpg?ezimgfmt=rs:400x600/rscb2/ng:webp/ngcb2)
 
 
