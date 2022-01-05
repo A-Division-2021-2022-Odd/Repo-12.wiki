@@ -1,5 +1,4 @@
 # Sorting Bots
-# The Coin Sorting Bot
 ## Types of coin sorting bots
 ## 1. The DIY coin sorting Bot 
  This cardboard based coin sorting machine will calculate and display total value of coins. It will also sort the coins by value. It seems to be an 
