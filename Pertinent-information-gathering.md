@@ -127,7 +127,11 @@ labors.
 ![object sorter 2](https://www.researchgate.net/profile/Jamshed-Iqbal-2/publication/280642894/figure/fig3/AS:667719041044493@1536208033556/AUTAREP-performing-object-sorting-operation-12.png)
 
 ### Refrences and Sources
-Google: https://ijesc.org/upload/6f91227660d7cefa03aa01c562112a91.Object%20Sorting%20Robot%20using%20Image%20Processing.pdf
+].”Colour object counting and sorting mechanism using
+image processing approach” Avadhoot R.Telepatil1, 2Prashant
+M. Jadhav Assistant Professor, Electronics & Telecomm.
+Engg. Dept, D.K.T.E’s TEI, Ich2 Assistant Professor,
+Electronics Engg. Dept, D.K.T.E’s TEI, Ich
 
 Google images: https://www.researchgate.net/profile/Jamshed-Iqbal-2/publication/280642894/figure/fig3/AS:667719041044493@1536208033556/AUTAREP-performing-object-sorting-operation-12.png
 
