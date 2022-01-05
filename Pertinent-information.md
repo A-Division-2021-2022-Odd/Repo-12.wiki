@@ -1,4 +1,4 @@
-#Sorting Bots
+# Sorting Bots
 # The Coin Sorting Bot
 ![Pictures mentioned here is for visualtion purpose only](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/11c458b938888912c9e81a4b36ce6f44/large.jpg)
 ## Why do we need this bot?
