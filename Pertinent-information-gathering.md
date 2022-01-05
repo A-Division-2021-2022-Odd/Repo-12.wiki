@@ -57,7 +57,22 @@ It is a machine that is sorting two types of plates. One of the plates have hole
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/LED-and-Photocell.jpg?ezimgfmt=rs:780x386/rscb2/ng:webp/ngcb2)
 ## Schematic Circuit Diagram
 ![](https://howtomechatronics.com/wp-content/uploads/2015/01/Electronics-circuit.jpg?ezimgfmt=rs:780x544/rscb2/ng:webp/ngcb2)
+
 The machine uses PIC16F628A micro-controller and it is programmed using MikroElektronika.
+|
+s.no|Contents|
+|----|------|
+|1.|Arduino Nano R3|
+|2. |3 TCRT5000 IR Sensors| 
+|3.| 12C LCD Module| 
+|4.| 9V Battery| 
+|5.| One Switch|
+|6.| Adafruit Standard LCD – 16 x 2 White on Blue|
+|7.| 3 x 10 Ohm Resistor| 
+|8.| One Full Size Cardboard| 
+|9.| Jumper Wires| 
+|10.| Resistor 10k Ohm| 
+|11.| 10 Ohm Resistor|
 ### Sources 
 Images And Copyright Holders: https://howtomechatronics.com
 
