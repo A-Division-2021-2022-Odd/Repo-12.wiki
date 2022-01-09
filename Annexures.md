@@ -1,6 +1,7 @@
 Design in Progress.....!
-> Website Links Which We Hunted For Our Project 
-> Coin Sorters Swiss Francs : https://youtu.be/EmDId2L5AWs 
-> Source-www.youtube.com
-> 3D printed device for sorting Swiss francs : https://www.thingiverse.com/thing:3078602 
-> Source-www.thingiverse.com
+* Website Links Which We Hunted For Our Project 
+
+* Coin Sorters Swiss Francs : https://youtu.be/EmDId2L5AWs 
+* Source-www.youtube.com
+* 3D printed device for sorting Swiss francs : https://www.thingiverse.com/thing:3078602 
+* Source-www.thingiverse.com
