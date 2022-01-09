@@ -2,8 +2,10 @@ Design in Progress.....!
 * Website Links Which We Hunted For Our Project 
 
 * Coin Sorters Swiss Francs : https://youtu.be/EmDId2L5AWs 
-* Source-www.youtube.com
+* Source- www.youtube.com
 * 3D printed device for sorting Swiss francs : https://www.thingiverse.com/thing:3078602 
-* Source-www.thingiverse.com
+* Source- www.thingiverse.com
 * Automated Recognition & Sort Mechanism : https://howtomechatronics.com/projects/mechatronics-student-project/
-* Source-howtomechatronics.com
+* Source- www.howtomechatronics.com
+* Automated Color Sorter : https://howtomechatronics.com/projects/arduino-color-sorter-project/
+* Source- www.howtomechatronics.com
