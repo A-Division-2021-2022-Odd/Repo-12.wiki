@@ -5,3 +5,5 @@ Design in Progress.....!
 * Source-www.youtube.com
 * 3D printed device for sorting Swiss francs : https://www.thingiverse.com/thing:3078602 
 * Source-www.thingiverse.com
+* Automated Recognition & Sort Mechanism : https://howtomechatronics.com/projects/mechatronics-student-project/
+* Source-howtomechatronics.com
