@@ -3,7 +3,8 @@ Design in Progress.....!
 
 * Coin Sorters Swiss Francs : https://youtu.be/EmDId2L5AWs 
 * Source- www.youtube.com
-* 3D printed device for sorting Swiss francs : https://www.thingiverse.com/thing:3078602 Copyright Holder aka Machine Designer - Coin Sorter/Münzsortierer CHF
+* 3D printed device for sorting Swiss francs : https://www.thingiverse.com/thing:3078602 
+* Copyright Holder aka Machine Designer - Coin Sorter/Münzsortierer CHF
 * Source- www.thingiverse.com
 * Automated Recognition & Sort Mechanism : https://howtomechatronics.com/projects/mechatronics-student-project/
 * Source- www.howtomechatronics.com
