@@ -1,5 +1,5 @@
-# From the q/a with the client the list of objectives found are
 
+# 1. Identify the Objectives
 |S.NO|Objective|
 |----|---------|
 |1|Machine should be semi automatic|
@@ -12,6 +12,37 @@
 
 ## Problem definition version 1.1:
 Design a semiautomatic durable machine which is portable and powered by battery and should be able to sort coins from different countries.
+
+# 2. Identify the Functions
+|s.no|Functions|
+|----|---------|
+|1|Should hold the coins|
+|2|Should allow the coins to slide into the mechanism|
+|3|Should pick up coins|
+|4|Should pass the coin on sorting slot|
+|5|Should sort the coin into respective slot|
+|6|Should count no. of coins in a single slot|
+|7|Should calculate total amount of money|
+|8|Shoulde signal after completion of sorting process|
+
+## Problem definition version 1.2:
+Design a semiautomatic durable machine which is portable and powered by battery and should be able to sort coins from different countries.
+The bot should be able to hold the coins and pass it through the coin picking mechanism. The mechanism shot slide the coin on the slot based slope and should get sorted accordingly. The bot should be able to count the no. of coins in a single slot and calculate the total amount of money in the bot.
+The bot should also be able to signal after the process is completed.
+
+# Identify the constraints
+|s.no|Constraints|
+|----|-----------|
+|1|The bot should tolerate a minimum load of 3 kgs|
+|2|The bot should be low budget of 2000$|
+|3|The bot should be of dimensions 4x2x2|
+|4|The bot should be battery powered|
+|5|The bot should be prepared within 4 months|
+
+## Problem definition version 1.3:
+Design a semiautomatic durable machine which is portable and powered by battery and should be able to sort coins from different countries.
+The bot should be able to hold the coins and pass it through the coin picking mechanism. The mechanism shot slide the coin on the slot based slope and should get sorted accordingly. The bot should be able to count the no. of coins in a single slot and calculate the total amount of money in the bot.
+The bot should also be able to signal after the process is completed. The machine should be able to hold a minimum weight of 3 kgs and must be of dimensions 4x2x2. It must be battery powered and must be made it a low budget of 2000$ and expected delivery is 4 months.
 
 ### After reviewing the problem once again
 |S.NO|functions, objectives, and constraints|
