@@ -11,3 +11,4 @@ Design in Progress.....!
 * Automated Color Sorter : https://howtomechatronics.com/projects/arduino-color-sorter-project/
 * Source- www.howtomechatronics.com
 * Source for building the coin sorting bot : https://youtu.be/5L47l9iUVqo
+* Source for coin measurements(RBI) : https://rbi.org.in/Scripts/restrospectcoins.aspx
