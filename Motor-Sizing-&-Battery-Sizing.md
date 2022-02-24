@@ -1,5 +1,4 @@
-# #Battery sizing
-Motor required: 1
+# Battery sizing
 *  Considering motor is working on full load 
 * i.e it consumes 300mA
 * Adapter rating 
