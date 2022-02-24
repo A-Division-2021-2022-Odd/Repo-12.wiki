@@ -2,9 +2,9 @@
 *  Considering motor is working on full load 
 * i.e it consumes 300mA
 * Adapter rating 
-* = Load motor *number of motors * Factor of Safety
-* = 300x1x1.2
-* =36mA=0.36A
+                = Load motor *number of motors * Factor of Safety
+                = 300x1x1.2
+                =36mA=0.36A
 * In general the adapter rating is assumed as 1A
 
 # Motor sizing
