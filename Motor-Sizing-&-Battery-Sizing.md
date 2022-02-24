@@ -9,10 +9,10 @@
 
 # Motor sizing
 * Motor required = 1 
-* F=coefficient of frictionxMxg
-* assuming approx mass of collection of coins is 0.3kg
-* F=0.4x0.3x9.8
-* F=1.176N
+*                  F=coefficient of frictionxMxg
+*                 (Assuming approx mass of collection of coins is 0.3kg)
+*                  F=0.4x0.3x9.8
+*                  F=1.176N
 
 * rpm of motor=10-30 rpm
 
